@@ -6,7 +6,7 @@ import numpy as np
 import roboticstoolbox as rtb # roboticstoolbox-python
 import pandas as pd
 
-hostname = ''
+hostname = '172.16.0.2'
 to_replay = True
 to_save = False
 output_path = ''
